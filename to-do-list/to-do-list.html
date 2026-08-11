@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <button class="menu-btn">☰</button>
+
+    <div class="profile">
+      <img src="./profile.jpg" alt="profile" class="avatar">
+      <h2 class="profile-name"> Isaac</h2>
+      <p class="profile-email">emmywrld270@gmail.com</p>
+    </div>
+
+    <hr>
+
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active">📋 My Tasks</a>
+      <a href="#" class="nav-item">⚙️ Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main content -->
+  <main class="main">
+    <button class="theme-toggle">🌙</button>
+
+    <h1>My Tasks</h1>
+
+    <!-- Add task row -->
+    <div class="add-task-row">
+      <input type="text" id="taskInput" placeholder="Type your task here..">
+      <button id="addBtn">+ Add</button>
+    </div>
+
+    <!-- Filters -->
+    <div class="task-controls">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button> |
+        <button class="filter-btn" data-filter="active">Active</button> |
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+      <span id="taskCount">2 tasks left</span>
+    </div>
+
+    <!-- Task list -->
+    <ul id="taskList" class="task-list"></ul>
+
+    <footer>© 2025</footer>
+  </main>
+
+  <script src="./to-do-list.js"></script>
+</body>
+</html>
